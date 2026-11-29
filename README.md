@@ -2,10 +2,10 @@
 
 <div align="left">
   <a href="https://github.com/kochi0903">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=kochi0903&show_icons=true&theme=dark&hide_border=true" height="150" alt="stats graph" />
+    <img src="https://github-stats-extended.vercel.app/api?username=kochi0903&show_icons=true&theme=dark&hide_border=true" height="150" alt="stats graph" />
   </a>
   <a href="https://github.com/kochi0903">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kochi0903&layout=compact&theme=dark&hide_border=true" height="150" alt="languages graph" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kochi0903&layout=compact&theme=dark&hide_border=true" height="150" alt="languages graph" />
   </a>
 </div>
 
